@@ -6555,6 +6555,9 @@ Signature: 8a477f597d28d172789f06886806bc55
                     true => folder.join("release").join(new),
                     false => folder.join(new),
                 };
+                // With the folder made for it, which takes space on ext4
+                let parent = new.parent().unwrap();
+                let added = if parent.exists() { &new } else { parent };
                 let (made, busy) = (new.clone(), cargo_in(70, folder));
                 // Asked before the preview, each removal and, after the first try, the second
                 let avoid = avoid_doing(move |n| {
@@ -6574,7 +6577,7 @@ Signature: 8a477f597d28d172789f06886806bc55
                 if folder.join("release/stuck/x").exists() {
                     assert!(new.exists(), "{}: {used}", folder.display());
                     assert_eq!(outcome.target_dirs.count, 0);
-                    let freed = before - (du(folder) - du(&new));
+                    let freed = before - (du(folder) - du(added));
                     let claimed = outcome.target_dirs.bytes;
                     assert!(claimed <= freed, "{claimed} of {freed}");
                 }
