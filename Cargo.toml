@@ -1,0 +1,38 @@
+[package]
+name = "mclean"
+version = "3.0.0"
+edition = "2024"
+rust-version = "1.100.1"
+authors = ["DFST"]
+description = "Safe, zero-dependency Rust CLI to reclaim Mac/Linux dev disk space (builds, caches, Docker, APFS snapshots) and redact secrets in shell history."
+license = "Apache-2.0"
+repository = "https://github.com/dfstio/mclean"
+readme = "README.md"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+
+[workspace]
+
+[workspace.package]
+publish = false
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+unsafe_op_in_unsafe_fn = "warn"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+expect_used = "warn"
+indexing_slicing = "warn"
+panic = "warn"
+string_slice = "warn"
+todo = "warn"
+unchecked_time_subtraction = "warn"
+undocumented_unsafe_blocks = "warn"
+unimplemented = "warn"
+unreachable = "warn"
+unwrap_used = "warn"

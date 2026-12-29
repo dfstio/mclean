@@ -1,0 +1,2 @@
+# The crate versions that rust.crates lets through: fresh ones (< 7 days) and vulnerable ones (for <= 30 days).
+# make allow and make update write this file.

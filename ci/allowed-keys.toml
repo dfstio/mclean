@@ -1,0 +1,4 @@
+# Findings of the kit's scan for keys that may stay; docs/adopt.md of the kit says where each form of an entry is shown. `history` is for hits gone from the tree.
+# { file = "src/a.rs", rule = "public-key/hex", fingerprint = "16 hex digits", reason = "why it may stay" },
+allow = []
+history = []

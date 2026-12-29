@@ -1,0 +1,9 @@
+# This repository's own settings of the kit. docs/adopt.md in the kit's repository explains each key.
+public = true
+branch = "main"
+
+[rust]
+policies = ["deny.toml:Cargo.toml"]
+
+[local]
+check = ["check-fmt"]
