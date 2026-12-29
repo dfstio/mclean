@@ -1,0 +1,17 @@
+target/
+.build
+
+.env
+.env.*
+
+.claude/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+plans/
+logs/
+data/
+.DS_Store
