@@ -39,11 +39,17 @@ From a local clone:
 make install
 ```
 
-Or directly from GitHub:
+Or the release `v3.0.0` from GitHub:
 
 ```sh
-cargo install --git https://github.com/dfstio/mclean --locked
+git clone --depth 1 --branch v3.0.0 https://github.com/dfstio/mclean
+cd mclean
+make install
 ```
+
+The tag cannot be moved. In the clone, `git rev-parse HEAD` must print its commit: `b448cfc07bb942d4c9ee84d7a266aee9829b1aeb01eb11f109685ead5f04662d`.
+
+`cargo install --git` does not work for this repository: cargo cannot read repositories in git's SHA-256 format yet.
 
 ## Usage
 
